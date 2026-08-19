@@ -10,7 +10,10 @@ I'm learning and building projects with:
 - SQL
 - zsh
 - Git & GitHub
-
+- C# 
+- SwiftUI
+- macOS
+- Xcode
 ## 🎓 Certifications
 
 Codecademy
