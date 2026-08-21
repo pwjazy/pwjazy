@@ -16,7 +16,9 @@ I studied and continue learning and building projects with:
 - Xcode
 ## 🎓 Certifications
 
-Codecademy: C++, Swift, Python, C#, Xcode, SwiftUI(Apps/Video games), XML, SQL
+Codecademy: C++, Swift, Python, C#, AI
+
+Self taught schooling: C++, Swift, Python, C#, AI, Xcode, SwiftUI(Apps/Video games), XML, SQL, macOS
 
 ## 🚀 Projects
 
