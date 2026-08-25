@@ -74,7 +74,7 @@ int main() {
 }
 
 
-//Calculator program 
+//Simple Calculator program 
 
 #include <iostream>
 using namespace std;
