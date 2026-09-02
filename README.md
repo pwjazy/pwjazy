@@ -24,7 +24,7 @@ Self taught schooling: C++, Swift, Python, C#, AI, Xcode, SwiftUI(Apps/Video gam
 
 My programming projects will be listed here.
 
-//Simple Weather Predictor
+//Simple C++ Weather Predictor
 #include <iostream>
 using namespace std;
 
@@ -74,7 +74,7 @@ int main() {
 }
 
 
-//Simple Calculator program 
+//Simple C++ Calculator program 
 
 #include <iostream>
 using namespace std;
