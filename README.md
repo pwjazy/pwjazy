@@ -2,7 +2,7 @@
 
 ## 💻 Programming
 
-I studied and continue learning and building projects with:
+I studied and continue learning and building projects with AI and:
 
 - Swift
 - C++
